@@ -1,0 +1,32 @@
+[
+  {
+    "id": "REG-2026001",
+    "participant_name": "Krittapat Kampunpech",
+    "email": "Pun56@example.com",
+    "phone": "0812345678",
+    "event_name": "UCL Watch Party: PSG vs Real Madrid",
+    "tickets": 2,
+    "status": "Confirmed",
+    "created_at": "2026-11-20 18:30:00"
+  },
+  {
+    "id": "REG-2026002",
+    "participant_name": "Nattapong Rakball",
+    "email": "nattapong@example.com",
+    "phone": "0898765432",
+    "event_name": "PSG Thailand Fan Meetup & Jersey Swap",
+    "tickets": 1,
+    "status": "Pending",
+    "created_at": "2026-11-22 14:15:00"
+  },
+   {
+    "id": "REG-2026003",
+    "participant_name": "Nattapong Rakball",
+    "email": "nattapong@example.com",
+    "phone": "0813567890",
+    "event_name": "UCL Watch Party: PSG vs Real Madrid",
+    "tickets": 1,
+    "status": "Pending",
+    "created_at": "2026-11-21 09:32:00"
+  }
+]
